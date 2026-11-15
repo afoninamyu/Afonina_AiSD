@@ -9,3 +9,5 @@
 * [Тема 3. Контейнеры (стек, очередь, дек)](/3.Containers(stack,queue,deque)) - [Условия](/3.Containers(stack,queue,deque)/README.md)
 
 * [Тема 4. Куча](/4.Heap) - [Условия](/4.Heap/README.md)
+
+* [Тема 5. Бинарные деревья поиска](/5.BinarySearchTrees) - [Условия](/5.BinarySearchTrees/README.md)
