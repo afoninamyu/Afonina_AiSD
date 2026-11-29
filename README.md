@@ -11,3 +11,5 @@
 * [Тема 4. Куча](/4.Heap) - [Условия](/4.Heap/README.md)
 
 * [Тема 5. Бинарные деревья поиска](/5.BinarySearchTrees) - [Условия](/5.BinarySearchTrees/README.md)
+
+* [Тема 6. Невзвешенные графы, DFS и BFS](/6.GraphsDFSBFS) - [Условия](/6.GraphsDFSBFS/README.md)
