@@ -13,3 +13,5 @@
 * [Тема 5. Бинарные деревья поиска](/5.BinarySearchTrees) - [Условия](/5.BinarySearchTrees/README.md)
 
 * [Тема 6. Невзвешенные графы, DFS и BFS](/6.GraphsDFSBFS) - [Условия](/6.GraphsDFSBFS/README.md)
+
+* [Тема 7. Взвешенные графы. Алгоритмы Дейкстры и Флойда](/7.WeightedGraphs) - [Условия](/7.WeightedGraphs/README.md)
